@@ -1,11 +1,11 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=12&amp;color=0:E8DCCB,100:A7C7BF" alt="Sand-to-sea-glass gradient">
-  <h1>Brighton Hedger</h1>
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=12&amp;color=0:E8DCCB,100:A7C7BF" alt="Sand-to-sea-glass gradient"><br>
-  <strong>Data management specialist</strong><br>
-  <em>Cooperative Institute for Marine and Atmospheric Research (CIMAR) · Pacific Islands Fisheries Science Center</em><br>
-  Honolulu, Hawaiʻi<br>
-  <a href="https://www.linkedin.com/in/brighton-hedger/"><img src="https://img.shields.io/badge/LinkedIn-829487?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <h3><big>Brighton Hedger</big></h3>
+  <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=12&amp;color=0:E8DCCB,100:A7C7BF" alt="Sand-to-sea-glass gradient">
+  <h3>Data Management Specialist</h3>
+  <p><em>Cooperative Institute for Marine and Atmospheric Research (CIMAR) · Pacific Islands Fisheries Science Center</em></p>
+  <p>Honolulu, Hawaiʻi</p>
+  <p><a href="https://www.linkedin.com/in/brighton-hedger/"><img src="https://img.shields.io/badge/LinkedIn-829487?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a></p>
 </div>
 
 I work with marine science teams on data management, automation, and mission data systems—from database upkeep and large-scale transfers to cloud migrations.
