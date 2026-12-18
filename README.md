@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=12&amp;color=0:E8DCCB,100:A7C7BF" alt="Sand-to-sea-glass gradient">
-  <h1><big><big>Brighton Hedger</big></big></h1>
+  <h3><img src="https://capsule-render.vercel.app/api?type=transparent&amp;height=70&amp;text=Brighton%20Hedger&amp;fontSize=44&amp;fontColor=829487" alt="Brighton Hedger"></h3>
   <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=12&amp;color=0:E8DCCB,100:A7C7BF" alt="Sand-to-sea-glass gradient">
   <h3>Data Management Specialist</h3>
   <p><em>Cooperative Institute for Marine and Atmospheric Research (CIMAR) · Pacific Islands Fisheries Science Center</em></p>
